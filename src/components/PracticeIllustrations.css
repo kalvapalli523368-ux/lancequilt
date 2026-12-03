@@ -1,0 +1,357 @@
+.visual-frame {
+  width: 100%;
+  min-height: 360px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  font-family: var(--font-sans);
+}
+
+.visual-frame--paper {
+  background-color: #ECEAE2;
+  background-image:
+    linear-gradient(to right, rgba(20, 23, 26, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 23, 26, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: var(--ink-primary);
+}
+
+.visual-frame--dark {
+  background-color: #131619;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: var(--ink-on-dark);
+}
+
+.visual-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.visual-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-copper);
+}
+
+.visual-frame--dark .visual-tag {
+  color: #E06D44;
+}
+
+.visual-meta {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.visual-frame--dark .visual-meta {
+  color: #9AA3AD;
+}
+
+.visual-foot {
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+}
+
+.visual-frame--dark .visual-foot {
+  color: #9AA3AD;
+}
+
+/* 01 Electronics Board */
+.pcb-board {
+  background-color: #F5F4EF;
+  border: 1.5px solid #14171A;
+  padding: 16px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pcb-board__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pcb-badge {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent-copper);
+  border: 1px solid var(--accent-copper);
+  padding: 2px 7px;
+}
+
+.pcb-canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.pcb-specs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.pcb-spec-cell {
+  background-color: #FFFFFF;
+  border: 1px solid var(--rule-strong);
+  padding: 8px 10px;
+}
+
+.pcb-spec-cell strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-primary);
+}
+
+.pcb-spec-cell span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--ink-muted);
+  margin-top: 2px;
+}
+
+/* 02 IoT Topology */
+.iot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr 0.95fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.iot-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.iot-node {
+  background-color: #1A1F24;
+  border: 1px solid #353E48;
+  padding: 10px 12px;
+}
+
+.iot-node__title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #F2F1EC;
+}
+
+.iot-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #E06D44;
+  flex-shrink: 0;
+}
+
+.iot-node__sub {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: #9AA3AD;
+  margin-top: 4px;
+}
+
+.iot-gateway {
+  background-color: #131619;
+  border: 1.5px solid #E06D44;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.iot-gateway__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #E06D44;
+}
+
+.iot-gateway__name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #F2F1EC;
+  margin: 4px 0 0;
+}
+
+.iot-gateway__list {
+  list-style: none;
+  margin: 0;
+  padding: 10px 0 0;
+  border-top: 1px solid #2B323A;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #C7CFD6;
+}
+
+/* 03 Recruitment Vetting Pipeline */
+.vet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+}
+
+.vet-col {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vet-col--light {
+  background-color: #F5F4EF;
+  border: 1px solid #B7BCC4;
+}
+
+.vet-col--dark {
+  background-color: #14171A;
+  border: 1px solid #14171A;
+  color: #F5F4EF;
+}
+
+.vet-col--accent {
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--accent-copper);
+}
+
+.vet-col__step {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.vet-col--dark .vet-col__step {
+  color: #E06D44;
+}
+
+.vet-col--accent .vet-col__step {
+  color: var(--accent-copper);
+  font-weight: 600;
+}
+
+.vet-col__title {
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.vet-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.vet-item-light {
+  background-color: #FFFFFF;
+  border: 1px solid var(--rule-light);
+  padding: 8px 9px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-secondary);
+}
+
+.vet-item-dark {
+  background-color: #1A1F24;
+  border: 1px solid #2B323A;
+  padding: 8px 9px;
+}
+
+.vet-item-dark span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: #F2F1EC;
+  margin-bottom: 6px;
+}
+
+.vet-bar {
+  height: 3px;
+  background-color: #2B323A;
+}
+
+.vet-bar__fill {
+  height: 100%;
+  background-color: #E06D44;
+}
+
+.vet-candidate {
+  background-color: #F5F4EF;
+  border: 1px solid var(--rule-light);
+  padding: 8px 9px;
+}
+
+.vet-candidate strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.vet-candidate span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--accent-status);
+  margin-top: 2px;
+}
+
+.vet-note {
+  margin-top: auto;
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 620px) {
+  .visual-frame {
+    padding: 16px;
+  }
+
+  .pcb-specs,
+  .iot-grid,
+  .vet-grid {
+    grid-template-columns: 1fr;
+  }
+}

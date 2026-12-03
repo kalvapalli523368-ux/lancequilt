@@ -1,0 +1,223 @@
+.contact-section {
+  padding: 68px 0 76px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.office-card {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--rule-strong);
+  padding: 28px;
+}
+
+.office-card__block {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--rule-light);
+  margin-bottom: 20px;
+}
+
+.office-card__block:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.office-card__address {
+  font-style: normal;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink-primary);
+  margin: 10px 0 0;
+}
+
+.office-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.office-meta-item span {
+  display: block;
+}
+
+.office-meta-item__val {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+  margin-top: 4px;
+}
+
+/* Inquiry Form */
+.inquiry-box {
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--rule-strong);
+}
+
+.inquiry-mode-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--rule-strong);
+  background-color: var(--surface-muted);
+}
+
+.inquiry-mode-tab {
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--rule-light);
+  padding: 15px 18px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.inquiry-mode-tab:last-child {
+  border-right: none;
+}
+
+.inquiry-mode-tab.is-active {
+  background-color: var(--surface-elevated);
+  box-shadow: inset 0 -2px 0 var(--accent-copper);
+}
+
+.inquiry-mode-tab__label {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.inquiry-form {
+  padding: 26px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field--full {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-secondary);
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: var(--surface-paper);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sharp);
+  font-size: 0.92rem;
+  color: var(--ink-primary);
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--accent-copper);
+  background-color: #FFFFFF;
+}
+
+.form-error {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: #A62B1F;
+  margin: 0 0 12px;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-top: 6px;
+}
+
+.submission-receipt {
+  padding: 26px;
+}
+
+.submission-receipt__badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-status);
+  border: 1px solid var(--accent-status);
+  padding: 3px 8px;
+  margin-bottom: 14px;
+}
+
+.submission-receipt h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  margin: 0 0 8px;
+}
+
+.submission-receipt p {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  margin: 0 0 16px;
+}
+
+.submission-receipt__pre {
+  background-color: var(--surface-paper);
+  border: 1px solid var(--rule-light);
+  padding: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  color: var(--ink-primary);
+  margin: 0 0 16px;
+}
+
+.submission-receipt__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@media (max-width: 900px) {
+  .contact-section {
+    padding: 48px 0 56px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 580px) {
+  .form-grid,
+  .office-meta-grid,
+  .inquiry-mode-tabs {
+    grid-template-columns: 1fr;
+  }
+}
