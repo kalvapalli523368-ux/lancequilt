@@ -10,19 +10,19 @@
 }
 
 .visual-frame--paper {
-  background-color: #ECEAE2;
+  background-color: var(--surface-muted);
   background-image:
-    linear-gradient(to right, rgba(20, 23, 26, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(20, 23, 26, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, rgba(24, 36, 99, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 36, 99, 0.045) 1px, transparent 1px);
   background-size: 28px 28px;
   color: var(--ink-primary);
 }
 
 .visual-frame--dark {
-  background-color: #131619;
+  background-color: var(--surface-carbon);
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
   background-size: 28px 28px;
   color: var(--ink-on-dark);
 }
@@ -45,7 +45,7 @@
 }
 
 .visual-frame--dark .visual-tag {
-  color: #E06D44;
+  color: var(--accent-sky-bright);
 }
 
 .visual-meta {
@@ -57,7 +57,7 @@
 }
 
 .visual-frame--dark .visual-meta {
-  color: #9AA3AD;
+  color: var(--ink-on-dark-muted);
 }
 
 .visual-foot {
@@ -69,13 +69,13 @@
 }
 
 .visual-frame--dark .visual-foot {
-  color: #9AA3AD;
+  color: var(--ink-on-dark-muted);
 }
 
 /* 01 Electronics Board */
 .pcb-board {
-  background-color: #F5F4EF;
-  border: 1.5px solid #14171A;
+  background-color: var(--surface-paper);
+  border: 1.5px solid var(--accent-navy);
   padding: 16px;
   position: relative;
   display: flex;
@@ -123,7 +123,7 @@
   display: block;
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  color: var(--ink-primary);
+  color: var(--accent-navy);
 }
 
 .pcb-spec-cell span {
@@ -150,8 +150,8 @@
 }
 
 .iot-node {
-  background-color: #1A1F24;
-  border: 1px solid #353E48;
+  background-color: var(--surface-carbon-alt);
+  border: 1px solid var(--rule-dark);
   padding: 10px 12px;
 }
 
@@ -162,13 +162,13 @@
   font-family: var(--font-display);
   font-size: 0.84rem;
   font-weight: 600;
-  color: #F2F1EC;
+  color: var(--ink-on-dark);
 }
 
 .iot-dot {
   width: 6px;
   height: 6px;
-  background-color: #E06D44;
+  background-color: var(--accent-sky-bright);
   flex-shrink: 0;
 }
 
@@ -176,13 +176,13 @@
   display: block;
   font-family: var(--font-mono);
   font-size: 0.66rem;
-  color: #9AA3AD;
+  color: var(--ink-on-dark-muted);
   margin-top: 4px;
 }
 
 .iot-gateway {
-  background-color: #131619;
-  border: 1.5px solid #E06D44;
+  background-color: var(--surface-carbon);
+  border: 1.5px solid var(--accent-sky-logo);
   padding: 14px;
   display: flex;
   flex-direction: column;
@@ -195,7 +195,7 @@
   font-size: 0.64rem;
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: #E06D44;
+  color: var(--accent-sky-bright);
 }
 
 .iot-gateway__name {
@@ -203,7 +203,7 @@
   font-size: 1rem;
   font-weight: 600;
   line-height: 1.2;
-  color: #F2F1EC;
+  color: var(--ink-on-dark);
   margin: 4px 0 0;
 }
 
@@ -211,13 +211,13 @@
   list-style: none;
   margin: 0;
   padding: 10px 0 0;
-  border-top: 1px solid #2B323A;
+  border-top: 1px solid var(--rule-dark);
   display: flex;
   flex-direction: column;
   gap: 6px;
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  color: #C7CFD6;
+  color: #CBD5E1;
 }
 
 /* 03 Recruitment Vetting Pipeline */
@@ -236,14 +236,14 @@
 }
 
 .vet-col--light {
-  background-color: #F5F4EF;
-  border: 1px solid #B7BCC4;
+  background-color: var(--surface-paper);
+  border: 1px solid var(--rule-strong);
 }
 
 .vet-col--dark {
-  background-color: #14171A;
-  border: 1px solid #14171A;
-  color: #F5F4EF;
+  background-color: var(--accent-navy);
+  border: 1px solid var(--accent-navy);
+  color: var(--ink-on-dark);
 }
 
 .vet-col--accent {
@@ -260,7 +260,7 @@
 }
 
 .vet-col--dark .vet-col__step {
-  color: #E06D44;
+  color: var(--accent-sky-bright);
 }
 
 .vet-col--accent .vet-col__step {
@@ -293,8 +293,8 @@
 }
 
 .vet-item-dark {
-  background-color: #1A1F24;
-  border: 1px solid #2B323A;
+  background-color: var(--surface-carbon-alt);
+  border: 1px solid var(--rule-dark);
   padding: 8px 9px;
 }
 
@@ -302,22 +302,22 @@
   display: block;
   font-family: var(--font-mono);
   font-size: 0.68rem;
-  color: #F2F1EC;
+  color: var(--ink-on-dark);
   margin-bottom: 6px;
 }
 
 .vet-bar {
   height: 3px;
-  background-color: #2B323A;
+  background-color: var(--rule-dark);
 }
 
 .vet-bar__fill {
   height: 100%;
-  background-color: #E06D44;
+  background-color: var(--accent-sky-bright);
 }
 
 .vet-candidate {
-  background-color: #F5F4EF;
+  background-color: var(--surface-paper);
   border: 1px solid var(--rule-light);
   padding: 8px 9px;
 }

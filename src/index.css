@@ -1,25 +1,28 @@
 :root {
-  --surface-paper: #F5F4EF;
+  --surface-paper: #F6F8FB;
   --surface-elevated: #FFFFFF;
-  --surface-muted: #ECEAE2;
-  --surface-carbon: #131619;
-  --surface-carbon-alt: #1A1F24;
+  --surface-muted: #EBF0F7;
+  --surface-carbon: #0E153A;
+  --surface-carbon-alt: #141E4E;
 
-  --ink-primary: #14171A;
-  --ink-secondary: #4B535B;
-  --ink-muted: #707982;
-  --ink-on-dark: #F2F1EC;
-  --ink-on-dark-muted: #9AA3AD;
+  --ink-primary: #0F172A;
+  --ink-secondary: #3E4C63;
+  --ink-muted: #64748B;
+  --ink-on-dark: #F1F5F9;
+  --ink-on-dark-muted: #9DB0CE;
 
-  --accent-copper: #B84A24;
-  --accent-copper-hover: #993A1A;
-  --accent-copper-soft: rgba(184, 74, 36, 0.08);
-  --accent-blueprint: #1D3557;
-  --accent-status: #2A6F4E;
+  --accent-navy: #182463;
+  --accent-copper: #0284C7;
+  --accent-copper-hover: #0369A1;
+  --accent-copper-soft: rgba(2, 132, 199, 0.08);
+  --accent-sky-bright: #38BDF8;
+  --accent-sky-logo: #0EA5E9;
+  --accent-blueprint: #182463;
+  --accent-status: #15803D;
 
-  --rule-light: #D6D8DC;
-  --rule-strong: #B7BCC4;
-  --rule-dark: #2B323A;
+  --rule-light: #D5DEE9;
+  --rule-strong: #B4C2D4;
+  --rule-dark: #25326B;
 
   --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
   --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
@@ -151,9 +154,9 @@ textarea {
 }
 
 .btn--primary {
-  background-color: var(--ink-primary);
-  color: var(--surface-paper);
-  border-color: var(--ink-primary);
+  background-color: var(--accent-navy);
+  color: #FFFFFF;
+  border-color: var(--accent-navy);
 }
 
 .btn--primary:hover {
@@ -168,7 +171,7 @@ textarea {
 }
 
 .btn--secondary:hover {
-  border-color: var(--ink-primary);
+  border-color: var(--accent-navy);
   background-color: var(--surface-elevated);
 }
 

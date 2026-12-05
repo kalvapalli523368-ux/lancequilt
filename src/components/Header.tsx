@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import logoImg from '../assets/logo.jpg';
 import { COMPANY_INFO } from '../data/lancequiltData';
 import './Header.css';
 
@@ -26,30 +27,11 @@ export function Header({ onSelectInquiryMode }: HeaderProps) {
     <header className="site-header">
       <div className="container header-main__inner">
         <a href="#top" className="brand-mark" aria-label="Lancequilt Home">
-          <svg
-            width="30"
-            height="30"
-            viewBox="0 0 32 32"
-            fill="none"
-            aria-hidden="true"
-          >
-            <rect width="32" height="32" fill="#14171A" />
-            <path
-              d="M7 7V25H17"
-              stroke="#F5F4EF"
-              strokeWidth="2.2"
-              strokeLinecap="square"
-            />
-            <path
-              d="M13 13H21L25 17V25"
-              stroke="#B84A24"
-              strokeWidth="2.2"
-              strokeLinecap="square"
-            />
-            <circle cx="13" cy="13" r="2" fill="#F5F4EF" />
-            <circle cx="25" cy="25" r="2" fill="#B84A24" />
-            <circle cx="23" cy="9" r="1.5" fill="#F5F4EF" />
-          </svg>
+          <img
+            src={logoImg}
+            alt="Lancequilt logo"
+            className="brand-mark__logo"
+          />
           <span className="brand-mark__name">{COMPANY_INFO.name}</span>
         </a>
 

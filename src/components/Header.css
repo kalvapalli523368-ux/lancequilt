@@ -2,7 +2,7 @@
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: rgba(245, 244, 239, 0.96);
+  background-color: rgba(246, 248, 251, 0.96);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--rule-light);
 }
@@ -19,6 +19,14 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
+}
+
+.brand-mark__logo {
+  height: 44px;
+  width: 44px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  flex-shrink: 0;
 }
 
 .brand-mark__name {
@@ -91,6 +99,7 @@
 }
 
 @media (max-width: 900px) {
+
   .header-nav,
   .header-actions .btn {
     display: none;
